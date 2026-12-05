@@ -1,6 +1,6 @@
 ## Olá! Eu sou o Pedro Albuquerque 👋
 
-- 🔐 Entrando na área de **Segurança da Informação**, vindo da Análise e Desenvolvimento de Sistemas
+- 🔐 Entrando na área de **Segurança da Informação**, formado em Análise e Desenvolvimento de Sistemas
 - 🧪 Estudando pentest e análise de vulnerabilidades em laboratórios próprios (Kali Linux, Metasploitable, DVWA)
 - 📌 Projeto em destaque: [dio-medusa-bruteforce](https://github.com/Pdrkz/dio-medusa-bruteforce) — simulação de ataques de força bruta (FTP e web) com Medusa
 - 🌱 Sempre aprendendo e documentando o processo aqui no GitHub
