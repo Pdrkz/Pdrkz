@@ -5,6 +5,14 @@
 - 📌 Projeto em destaque: [dio-medusa-bruteforce](https://github.com/Pdrkz/dio-medusa-bruteforce) — simulação de ataques de força bruta (FTP e web) com Medusa
 - 🌱 Sempre aprendendo e documentando o processo aqui no GitHub
 
+### 🛠️ Ferramentas que uso
+
+<div>
+<img src="https://img.shields.io/badge/-Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white">
+<img src="https://img.shields.io/badge/-Nmap-4E8EE9?style=for-the-badge">
+<img src="https://img.shields.io/badge/-Medusa-CC0000?style=for-the-badge">
+</div>
+
 ##
 
 <div>
